@@ -11,7 +11,7 @@ class Pomo < Formula
     libexec.install "pomo.py"
     (bin/"pomo").write <<~SHELL
       #!/bin/bash
-      exec "#{Formula["python@3.12"].opt_bin}/python3.12" "#{libexec}/pomo.py" "$@"
+      exec "#{formula_opt_bin("python@3.12")}/python3.12" "#{libexec}/pomo.py" "$@"
     SHELL
     bin.install_symlink "pomo" => "pomodoro"
   end
