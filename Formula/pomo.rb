@@ -1,8 +1,8 @@
 class Pomo < Formula
   desc "Pomodoro timer with ASCII big digits, session tracking and stats"
   homepage "https://github.com/HinBenjamin/pomo"
-  url "https://github.com/HinBenjamin/pomo/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "c185c0427ae0c15c7523da8c96c274152272a3981f11cb1da73579fb52178ad2"
+  url "https://github.com/HinBenjamin/pomo/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "3d5ef892deb3b549c9adb114cbb6c77bfcb11619ce3ba2eb217708e35bf32baa"
   license "MIT"
 
   depends_on "python@3.12"
